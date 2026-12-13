@@ -65,8 +65,6 @@ Page content lives in `src/data/`, so copy changes do not require touching compo
 
 **Performance.** Screenshots are compressed WebP files with explicit dimensions (no layout shift) and lazy loading below the fold.
 
-**AI assistance.** I used AI tools to help scaffold and iterate on the code, then reviewed, tested and edited it myself.
-
 ## Notes
 
 - The sample name and contact details visible in the app screenshots (for example "Ada Lovelace") are demo content from the app, not real people.
